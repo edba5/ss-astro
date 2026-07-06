@@ -1,14 +1,14 @@
 {
   "site": {
-    "title": "Power AI - A Free AI SaaS Website Template built with Astro",
-    "base_url": "https://powerai-astro.pages.dev/",
+    "title": "Saqqara Torre 2",
+    "base_url": "https://www.smartspaces.mx",
     "base_path": "/",
     "trailing_slash": false,
     "favicon": "/images/favicon.png",
     "logo": "/images/logo.png",
-    "logo_width": "137",
+    "logo_width": "264",
     "logo_height": "46",
-    "logo_text": "Power AI"
+    "logo_text": "Smart Spaces"
   },
 
   "settings": {
@@ -23,26 +23,26 @@
     "contact_form_action": "#",
     "apply_form_action": "#",
     "newsletter_form_action": "#",
-    "footer_text": "Own traditional and AI search with a powerful platform",
-    "mail": "john@example.com",
-    "phone": "(+1) 123-346-7890",
-    "copyright": "Designed and Developed by [Sitepins - a Git-based CMS for Static Sites.](https://sitepins.com)"
+    "footer_text": "Departamento EB-TX1002 en Saqqara Torre 2, presentado por Smart Spaces.",
+    "mail": "info@smartspaces.mx",
+    "phone": "+52 55 1680 1341",
+    "copyright": "Smart Spaces - Informacion sujeta a validacion documental y disponibilidad."
   },
 
   "navigation_button": {
     "enable": true,
-    "label": "Edit with Sitepins",
-    "link": "https://app.sitepins.com/new/clone?name=PoweraiAstro&repository=https://github.com/sitepins/powerai-astro&aff=poweraiastro"
+    "label": "WhatsApp",
+    "link": "https://wa.me/525516801341?text=Hola%2C%20quiero%20recibir%20informacion%20del%20departamento%20EB-TX1002%20en%20Saqqara%20Torre%202."
   },
 
   "google_tag_manager": {
     "enable": false,
-    "gtm_id": "GTM-XXXXXX"
+    "gtm_id": "GTM-NP9LQXLZ"
   },
 
   "metadata": {
-    "meta_author": "Sitepins",
-    "meta_image": "/images/og-image.png",
-    "meta_description": "PowerAI Astro is a free, dark-themed AI SaaS website template built with Astro. It has 15+ pre-built pages, 47 components and shortcodes."
+    "meta_author": "Smart Spaces",
+    "meta_image": "/images/saqqara/hero-building.webp",
+    "meta_description": "Departamento en venta en Saqqara Torre 2, San Pedro Garza Garcia. 110 m2, terraza, 1 recamara, 2 cajones, bodega y amenidades premium."
   }
 }

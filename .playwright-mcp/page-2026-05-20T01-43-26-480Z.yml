@@ -1,0 +1,220 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - navigation [ref=e3]:
+      - link "Saqqara Torre 2" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - img "Saqqara Torre 2" [ref=e6]
+      - button "Open menu" [ref=e7] [cursor=pointer]:
+        - img "Menu Open" [ref=e8]
+  - main [ref=e10]:
+    - generic [ref=e11]:
+      - img "Torre Saqqara frente al Club Campestre y la Sierra Madre" [ref=e12]
+      - generic [ref=e14]:
+        - generic [ref=e15]: Smart Spaces presenta
+        - generic [ref=e16]:
+          - generic [ref=e17]:
+            - paragraph [ref=e18]: EB-TX1002 · Saqqara Torre 2
+            - heading "Departamento listo para escriturar en Jardines de Campestre." [level=1] [ref=e19]
+            - paragraph [ref=e20]: Una oportunidad de 110 m2 en una de las torres residenciales mas reconocidas de San Pedro Garza Garcia, con terraza, bodega, dos cajones y una vida de amenidades de primer nivel.
+            - generic [ref=e21]:
+              - link "Solicitar informacion por WhatsApp" [ref=e22] [cursor=pointer]:
+                - /url: https://wa.me/525516801341?text=Hola%2C%20quiero%20recibir%20informacion%20del%20departamento%20EB-TX1002%20en%20Saqqara%20Torre%202.
+              - link "Enviar formulario" [ref=e23] [cursor=pointer]:
+                - /url: "#contacto"
+          - complementary "Ficha rapida de la propiedad" [ref=e24]:
+            - img "Interior del departamento EB-TX1002 con salida a terraza" [ref=e25]
+            - generic [ref=e26]:
+              - generic [ref=e27]: Precio final
+              - strong [ref=e28]: $11,800,000 MXN
+            - generic [ref=e29]:
+              - generic [ref=e30]:
+                - term [ref=e31]: Recamara
+                - definition [ref=e32]: "1"
+              - generic [ref=e33]:
+                - term [ref=e34]: baños
+                - definition [ref=e35]: "1.5"
+              - generic [ref=e36]:
+                - term [ref=e37]: Mant.
+                - definition [ref=e38]: $6,000
+    - region "Datos principales" [ref=e39]:
+      - generic [ref=e41]:
+        - generic [ref=e42]:
+          - strong [ref=e43]: $11.8 MDP
+          - generic [ref=e44]: Precio de venta
+        - generic [ref=e45]:
+          - strong [ref=e46]: 110 m2
+          - generic [ref=e47]: Construccion
+        - generic [ref=e48]:
+          - strong [ref=e49]: Piso 9
+          - generic [ref=e50]: Torre 2
+        - generic [ref=e51]:
+          - strong [ref=e52]: 2 cajones
+          - generic [ref=e53]: Bodega incluida
+    - generic [ref=e55]:
+      - generic [ref=e56]:
+        - paragraph [ref=e57]: El departamento
+        - heading "Compacto, nuevo y con lo que realmente importa resuelto." [level=2] [ref=e58]
+      - generic [ref=e59]:
+        - paragraph [ref=e60]: La propiedad se entrega equipada con cocina, climas, canceles, bodega y dos cajones de estacionamiento. Su distribucion de una recamara permite una operacion eficiente para vivirlo, rentarlo o conservarlo como activo patrimonial en San Pedro.
+        - list [ref=e61]:
+          - listitem [ref=e62]: 1 recamara con baño completo
+          - listitem [ref=e63]: Medio baño de visitas
+          - listitem [ref=e64]: Terraza privada
+          - listitem [ref=e65]: Cocina equipada
+          - listitem [ref=e66]: Climas y canceles instalados
+          - listitem [ref=e67]: Listo para escriturar
+    - region "Galeria del departamento" [ref=e68]:
+      - generic [ref=e70]:
+        - figure "Area social" [ref=e71]:
+          - img "Area social del departamento con ventanal hacia la ciudad" [ref=e72]
+          - generic [ref=e73]: Area social
+        - figure "Cocina equipada" [ref=e74]:
+          - img "Cocina equipada con cubierta negra y carpinteria clara" [ref=e75]
+          - generic [ref=e76]: Cocina equipada
+        - figure "Terraza" [ref=e77]:
+          - img "Terraza del departamento con vista urbana desde Saqqara Torre 2" [ref=e78]
+          - generic [ref=e79]: Terraza
+        - figure "baño principal" [ref=e80]:
+          - img "baño completo con canceles de cristal y cubiertas oscuras" [ref=e81]
+          - generic [ref=e82]: baño principal
+    - generic [ref=e84]:
+      - generic [ref=e85]:
+        - paragraph [ref=e86]: Lectura de oportunidad
+        - heading "Un precio de entrada poco comun para Saqqara." [level=2] [ref=e87]
+      - generic [ref=e88]:
+        - paragraph [ref=e89]: La renta estimada para este perfil de departamento se ubica entre $70,000 y $75,000 mensuales, sujeta a condiciones de mercado, equipamiento final y perfil del arrendatario.
+        - paragraph [ref=e90]: Como referencia comercial, el ultimo departamento vendido de este tipo se reporta alrededor de $15 MDP. La comparacion sugiere un margen de valor atractivo, siempre sujeto a validacion documental y condiciones de cierre.
+    - generic [ref=e92]:
+      - generic [ref=e93]:
+        - paragraph [ref=e94]: Amenidades de Torre Saqqara
+        - 'heading "Mas que un departamento: una infraestructura residencial completa." [level=2] [ref=e95]'
+        - paragraph [ref=e96]: Saqqara integra espacios sociales, wellness, trabajo y entretenimiento que elevan el dia a dia y sostienen la demanda de renta en la zona.
+      - generic [ref=e97]:
+        - figure "Alberca y jardines" [ref=e98]:
+          - img "Alberca y jardines de amenidades en Torre Saqqara" [ref=e99]
+          - generic [ref=e100]: Alberca y jardines
+        - figure "Asadores y centro culinario" [ref=e101]:
+          - img "Render de area exterior con asadores y jardines en Saqqara" [ref=e102]
+          - generic [ref=e103]: Asadores y centro culinario
+        - figure "Gimnasio y wellness" [ref=e104]:
+          - img "Gimnasio y salon de yoga con vista panoramica" [ref=e105]
+          - generic [ref=e106]: Gimnasio y wellness
+        - figure "Sports bar y salones" [ref=e107]:
+          - img "Sports bar y area social de amenidades en Torre Saqqara" [ref=e108]
+          - generic [ref=e109]: Sports bar y salones
+      - list [ref=e110]:
+        - listitem [ref=e111]: Alberca
+        - listitem [ref=e112]: Jacuzzi
+        - listitem [ref=e113]: Spa, sauna y vapor
+        - listitem [ref=e114]: Gimnasio
+        - listitem [ref=e115]: Canchas de padel
+        - listitem [ref=e116]: Centro culinario
+        - listitem [ref=e117]: Asadores
+        - listitem [ref=e118]: Cowork
+        - listitem [ref=e119]: Practica de golf
+        - listitem [ref=e120]: Salon polivalente
+        - listitem [ref=e121]: Salones de reunion
+        - listitem [ref=e122]: Ludoteca
+    - generic [ref=e124]:
+      - generic [ref=e125]:
+        - paragraph [ref=e126]: Ubicacion
+        - heading "Av. José Vasconcelos 153, Jardines del Campestre." [level=2] [ref=e127]
+        - paragraph [ref=e128]: Una direccion consolidada en San Pedro Garza García, cerca del Club Campestre, servicios de Valle y conexiones rapidas hacia los principales corredores de la zona.
+        - link "Abrir ubicación en Google Maps" [ref=e129] [cursor=pointer]:
+          - /url: https://www.google.com/maps/search/?api=1&query=Av.%20Jose%20Vasconcelos%20153%2C%20Jardines%20de%20Campestre%2C%20San%20Pedro%20Garza%20Garcia%2C%20Nuevo%20Leon
+      - img "Fachada de Torre Saqqara vista desde nivel de calle" [ref=e130]
+    - region "Tour en video" [ref=e131]:
+      - generic [ref=e135]:
+        - paragraph [ref=e136]: Tour disponible
+        - heading "Recorre el departamento antes de agendar." [level=2] [ref=e137]
+        - paragraph [ref=e138]: El video ayuda a validar distribucion, entrada de luz, acabados y proporcion real de los espacios antes de coordinar una visita.
+    - generic [ref=e140]:
+      - generic [ref=e141]:
+        - paragraph [ref=e142]: Contacto directo
+        - heading "Agenda una llamada o solicita la ficha completa." [level=2] [ref=e143]
+        - paragraph [ref=e144]: Deja tus datos y se abrirá WhatsApp con un mensaje listo para Smart Spaces. Tambien puedes escribir directo al número de contacto.
+        - generic [ref=e145]:
+          - generic [ref=e146]: WhatsApp
+          - link "+52 55 1680 1341" [ref=e147] [cursor=pointer]:
+            - /url: https://wa.me/525516801341?text=Hola%2C%20quiero%20recibir%20informacion%20del%20departamento%20EB-TX1002%20en%20Saqqara%20Torre%202.
+      - generic [ref=e148]:
+        - generic [ref=e149]:
+          - text: Nombre
+          - textbox "Nombre" [ref=e150]
+        - generic [ref=e151]:
+          - text: Teléfono
+          - textbox "Teléfono" [ref=e152]
+        - generic [ref=e153]:
+          - text: Email
+          - textbox "Email" [ref=e154]
+        - generic [ref=e155]:
+          - text: Interés principal
+          - combobox "Interés principal" [ref=e156]:
+            - option "Quiero agendar visita" [selected]
+            - option "Quiero ficha y documentos"
+            - option "Quiero analizarlo como inversión"
+            - option "Quiero hacer una oferta"
+        - generic [ref=e157]:
+          - text: Mensaje
+          - textbox "Mensaje" [ref=e158]: Me interesa el departamento EB-TX1002 en Saqqara Torre 2.
+        - button "Enviar por WhatsApp" [ref=e159]
+    - link "Contactar por WhatsApp" [ref=e160] [cursor=pointer]:
+      - /url: https://wa.me/525516801341?text=Hola%2C%20quiero%20recibir%20informacion%20del%20departamento%20EB-TX1002%20en%20Saqqara%20Torre%202.
+      - text: WhatsApp
+  - contentinfo [ref=e161]:
+    - generic [ref=e162]:
+      - generic [ref=e163]:
+        - generic [ref=e164]:
+          - link "Saqqara Torre 2" [ref=e165] [cursor=pointer]:
+            - /url: /
+            - img "Saqqara Torre 2" [ref=e166]
+          - paragraph [ref=e167]: Departamento EB-TX1002 en Saqqara Torre 2, presentado por Smart Spaces.
+          - list [ref=e168]:
+            - listitem [ref=e169]:
+              - link "info@smartspaces.mx" [ref=e170] [cursor=pointer]:
+                - /url: mailto:info@smartspaces.mx
+            - listitem [ref=e171]:
+              - link "+52 55 1680 1341" [ref=e172] [cursor=pointer]:
+                - /url: tel:+52 55 1680 1341
+        - generic [ref=e174]:
+          - generic [ref=e175]:
+            - heading "Propiedad" [level=3] [ref=e176]
+            - list [ref=e177]:
+              - listitem [ref=e178]:
+                - link "Inicio" [ref=e179] [cursor=pointer]:
+                  - /url: "#inicio"
+              - listitem [ref=e180]:
+                - link "Departamento" [ref=e181] [cursor=pointer]:
+                  - /url: "#departamento"
+              - listitem [ref=e182]:
+                - link "Amenidades" [ref=e183] [cursor=pointer]:
+                  - /url: "#amenidades"
+          - generic [ref=e184]:
+            - heading "Informacion" [level=3] [ref=e185]
+            - list [ref=e186]:
+              - listitem [ref=e187]:
+                - link "Inversion" [ref=e188] [cursor=pointer]:
+                  - /url: "#inversion"
+              - listitem [ref=e189]:
+                - link "Ubicacion" [ref=e190] [cursor=pointer]:
+                  - /url: "#ubicacion"
+              - listitem [ref=e191]:
+                - link "Contacto" [ref=e192] [cursor=pointer]:
+                  - /url: "#contacto"
+          - generic [ref=e193]:
+            - heading "Contacto" [level=3] [ref=e194]
+            - list [ref=e195]:
+              - listitem [ref=e196]:
+                - link "WhatsApp" [ref=e197] [cursor=pointer]:
+                  - /url: https://wa.me/525516801341?text=Hola%2C%20quiero%20recibir%20informacion%20del%20departamento%20EB-TX1002%20en%20Saqqara%20Torre%202.
+              - listitem [ref=e198]:
+                - link "Smart Spaces" [ref=e199] [cursor=pointer]:
+                  - /url: https://www.smartspaces.mx/
+              - listitem [ref=e200]:
+                - link "Google Maps" [ref=e201] [cursor=pointer]:
+                  - /url: https://www.google.com/maps/search/?api=1&query=Av.%20Jose%20Vasconcelos%20153%2C%20Jardines%20de%20Campestre%2C%20San%20Pedro%20Garza%20Garcia%2C%20Nuevo%20Leon
+      - generic [ref=e202]:
+        - heading "Saqqara Torre 2" [level=1] [ref=e203]
+        - generic [ref=e204]:
+          - paragraph [ref=e205]: Smart Spaces - Informacion sujeta a validacion documental y disponibilidad.
+          - list

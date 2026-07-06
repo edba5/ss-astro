@@ -1,167 +1,66 @@
 {
   "main": [
     {
-      "name": "Home",
-      "url": "/"
+      "name": "Departamento",
+      "url": "#departamento"
     },
     {
-      "name": "About",
-      "url": "/about"
+      "name": "Amenidades",
+      "url": "#amenidades"
     },
     {
-      "name": "Features",
-      "url": "/features"
+      "name": "Inversion",
+      "url": "#inversion"
     },
     {
-      "name": "Pages",
-      "url": "",
-      "hasChildren": true,
-      "mega_menu": {
-        "mega_menu_title": "Resources",
-        "page_title": "Pages",
-        "mega_menu_groups": [
-          [
-            {
-              "name": "Pricing",
-              "url": "/pricing",
-              "description": "View our pricing plans",
-              "icon": "HiOutlineTag"
-            },
-            {
-              "name": "Changelog",
-              "url": "/changelog",
-              "description": "Latest updates and fixes",
-              "icon": "HiOutlineNewspaper"
-            },
-            {
-              "name": "Integrations",
-              "url": "/integrations",
-              "description": "Connect your favorite tools",
-              "icon": "HiOutlineCog"
-            }
-          ],
-          [
-            {
-              "name": "Blog",
-              "url": "/blog",
-              "description": "Read our latest articles",
-              "icon": "HiOutlinePencil"
-            },
-            {
-              "name": "Case Study",
-              "url": "/case-studies",
-              "description": "See success stories",
-              "icon": "HiOutlineChartBar"
-            },
-            {
-              "name": "Careers",
-              "url": "/careers",
-              "description": "Join our growing team",
-              "icon": "HiOutlineUserGroup"
-            }
-          ]
-        ],
-
-        "page_links": [
-          {
-            "name": "Contact Us",
-            "url": "/contact",
-            "icon": ""
-          },
-          {
-            "name": "Privacy Policy",
-            "url": "/privacy-policy",
-            "icon": ""
-          },
-          {
-            "name": "Terms & Conditions",
-            "url": "/terms-of-service",
-            "icon": ""
-          },
-          {
-            "name": "Changelog",
-            "url": "/changelog",
-            "icon": ""
-          },
-          {
-            "name": "Elements",
-            "url": "/elements",
-            "icon": ""
-          },
-          {
-            "name": "404",
-            "url": "/404",
-            "icon": ""
-          }
-        ]
-      }
+      "name": "Ubicacion",
+      "url": "#ubicacion"
+    },
+    {
+      "name": "Contacto",
+      "url": "#contacto"
     }
   ],
   "footer_company": [
     {
-      "name": "Home",
-      "url": "/"
+      "name": "Inicio",
+      "url": "#inicio"
     },
     {
-      "name": "About Us",
-      "url": "/about"
+      "name": "Departamento",
+      "url": "#departamento"
     },
     {
-      "name": "Features",
-      "url": "/features"
-    },
-    {
-      "name": "Pricing Plans",
-      "url": "/pricing"
-    },
-    {
-      "name": "Contact Us",
-      "url": "/contact"
+      "name": "Amenidades",
+      "url": "#amenidades"
     }
   ],
   "footer_resource": [
     {
-      "name": "Blog",
-      "url": "/blog"
+      "name": "Inversion",
+      "url": "#inversion"
     },
     {
-      "name": "Case Study",
-      "url": "/case-studies"
+      "name": "Ubicacion",
+      "url": "#ubicacion"
     },
     {
-      "name": "Integrations",
-      "url": "/integrations"
-    },
-
-    {
-      "name": "Careers",
-      "url": "/careers"
-    },
-    {
-      "name": "Contact",
-      "url": "/contact"
+      "name": "Contacto",
+      "url": "#contacto"
     }
   ],
   "footer_legal": [
     {
-      "name": "Privacy Policy",
-      "url": "/privacy-policy"
+      "name": "WhatsApp",
+      "url": "https://wa.me/525516801341?text=Hola%2C%20quiero%20recibir%20informacion%20del%20departamento%20EB-TX1002%20en%20Saqqara%20Torre%202."
     },
     {
-      "name": "Terms of Service",
-      "url": "/terms-of-service"
+      "name": "Smart Spaces",
+      "url": "https://www.smartspaces.mx/"
     },
     {
-      "name": "Changelog",
-      "url": "/changelog"
-    },
-    {
-      "name": "Help Desk",
-      "url": "/contact"
-    },
-    {
-      "name": "404 Page",
-      "url": "/404"
+      "name": "Google Maps",
+      "url": "https://www.google.com/maps/search/?api=1&query=Av.%20Jose%20Vasconcelos%20153%2C%20Jardines%20de%20Campestre%2C%20San%20Pedro%20Garza%20Garcia%2C%20Nuevo%20Leon"
     }
   ]
 }

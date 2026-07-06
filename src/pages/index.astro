@@ -1,42 +1,928 @@
 ---
 import Base from "@/layouts/Base.astro";
-import Hero from "@/components/Hero.astro";
-import Statistics from "@/components/Statistics";
-import CallToAction from "@/partials/CallToAction.astro";
-import EssentialFeatures from "@/partials/EssentialFeatures.astro";
-import FAQ from "@/partials/FAQ";
-import Integration from "@/partials/Integration";
-import KeyFeatures from "@/partials/KeyFeatures.astro";
-import Pricing from "@/partials/Pricing";
-import Testimonials from "@/partials/Testimonials";
-import TrustedClients from "@/partials/TrustedClients";
-import WhyChooseUs from "@/partials/WhyChooseUs.astro";
-import { getListPage } from "@/lib/contentParser";
 
-const homepage = await getListPage("homepage/-index.md");
-const trusted_clients = await getListPage("sections/trusted-clients.md");
-const key_features = await getListPage("sections/key-features.md");
-const essential_features = await getListPage("sections/essential-features.md");
-const whyChooseUs = await getListPage("sections/why-choose-us.md");
-const integration = await getListPage("sections/integration.md");
-const pricing = await getListPage("sections/pricing.md");
-const testimonial = await getListPage("sections/testimonial.md");
-const faq = await getListPage("sections/faq.md");
-const callToAction = await getListPage("sections/call-to-action.md");
-const statistics = await getListPage("sections/statistics.md");
-const { banner } = homepage.frontmatter;
+const whatsappNumber = "525516801341";
+const whatsappLeadUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(
+  "Hola, quiero recibir informacion del departamento EB-TX1002 en Saqqara Torre 2.",
+)}`;
+
+const propertyStats = [
+  { value: "$11.8 MDP", label: "Precio de venta" },
+  { value: "110 m2", label: "Construccion" },
+  { value: "Piso 9", label: "Torre 2" },
+  { value: "2 cajones", label: "Bodega incluida" },
+];
+
+const quickFacts = [
+  "1 recamara con baño completo",
+  "Medio baño de visitas",
+  "Terraza privada",
+  "Cocina equipada",
+  "Climas y canceles instalados",
+  "Listo para escriturar",
+];
+
+const apartmentGallery = [
+  {
+    src: "/images/saqqara/living-view.webp",
+    alt: "Area social del departamento con ventanal hacia la ciudad",
+    label: "Area social",
+  },
+  {
+    src: "/images/saqqara/kitchen.webp",
+    alt: "Cocina equipada con cubierta negra y carpinteria clara",
+    label: "Cocina equipada",
+  },
+  {
+    src: "/images/saqqara/terrace-view.webp",
+    alt: "Terraza del departamento con vista urbana desde Saqqara Torre 2",
+    label: "Terraza",
+  },
+  {
+    src: "/images/saqqara/main-bath.webp",
+    alt: "baño completo con canceles de cristal y cubiertas oscuras",
+    label: "baño principal",
+  },
+];
+
+const amenities = [
+  "Alberca",
+  "Jacuzzi",
+  "Spa, sauna y vapor",
+  "Gimnasio",
+  "Canchas de padel",
+  "Centro culinario",
+  "Asadores",
+  "Cowork",
+  "Practica de golf",
+  "Salon polivalente",
+  "Salones de reunion",
+  "Ludoteca",
+];
+
+const amenityGallery = [
+  {
+    src: "/images/saqqara/pool.webp",
+    alt: "Alberca y jardines de amenidades en Torre Saqqara",
+    title: "Alberca y jardines",
+  },
+  {
+    src: "/images/saqqara/grill-render.webp",
+    alt: "Render de area exterior con asadores y jardines en Saqqara",
+    title: "Asadores y centro culinario",
+  },
+  {
+    src: "/images/saqqara/gym.webp",
+    alt: "Gimnasio y salon de yoga con vista panoramica",
+    title: "Gimnasio y wellness",
+  },
+  {
+    src: "/images/saqqara/sports-bar.webp",
+    alt: "Sports bar y area social de amenidades en Torre Saqqara",
+    title: "Sports bar y salones",
+  },
+];
 ---
 
-<Base>
-  <Hero data={banner} />
-  <TrustedClients data={trusted_clients} client:visible />
-  <KeyFeatures data={key_features} />
-  <Statistics data={statistics} client:visible />
-  <EssentialFeatures data={essential_features} />
-  <WhyChooseUs data={whyChooseUs} />
-  <Integration data={integration} client:visible />
-  <Pricing data={pricing} client:visible />
-  <Testimonials data={testimonial} client:visible />
-  <FAQ data={faq} client:visible />
-  <CallToAction data={callToAction} />
+<Base
+  title="Departamento en venta en Saqqara Torre 2"
+  meta_title="Saqqara Torre 2 | Departamento EB-TX1002 en venta"
+  description="Departamento de 110 m2 en Saqqara Torre 2, San Pedro Garza Garcia. 1 recamara, terraza, 2 cajones, bodega y amenidades premium."
+  image="/images/saqqara/hero-building.webp"
+>
+  <section class="saqqara-hero" id="inicio">
+    <img
+      src="/images/saqqara/hero-building.webp"
+      alt="Torre Saqqara frente al Club Campestre y la Sierra Madre"
+      class="saqqara-hero__image"
+      width="1800"
+      height="1347"
+      loading="eager"
+      fetchpriority="high"
+    />
+    <div class="saqqara-hero__shade"></div>
+    <div class="container saqqara-hero__content">
+      <div class="saqqara-eyebrow">Smart Spaces presenta</div>
+      <div class="saqqara-hero__grid">
+        <div class="saqqara-hero__copy">
+          <p class="saqqara-kicker">EB-TX1002 · Saqqara Torre 2</p>
+          <h1>Departamento listo para escriturar en Jardines de Campestre.</h1>
+          <p class="saqqara-lead">
+            Una oportunidad de 110 m2 en una de las torres residenciales mas
+            reconocidas de San Pedro Garza Garcia, con terraza, bodega, dos
+            cajones y una vida de amenidades de primer nivel.
+          </p>
+          <div class="saqqara-actions">
+            <a class="saqqara-button saqqara-button--primary" href={whatsappLeadUrl}>
+              Solicitar informacion por WhatsApp
+            </a>
+            <a class="saqqara-button saqqara-button--ghost" href="#contacto">
+              Enviar formulario
+            </a>
+          </div>
+        </div>
+
+        <aside class="saqqara-hero__card" aria-label="Ficha rapida de la propiedad">
+          <img
+            src="/images/saqqara/living-view.webp"
+            alt="Interior del departamento EB-TX1002 con salida a terraza"
+            width="1400"
+            height="1050"
+            loading="eager"
+          />
+          <div class="saqqara-price">
+            <span>Precio final</span>
+            <strong>$11,800,000 MXN</strong>
+          </div>
+          <dl class="saqqara-mini-specs">
+            <div><dt>Recamara</dt><dd>1</dd></div>
+            <div><dt>baños</dt><dd>1.5</dd></div>
+            <div><dt>Mant.</dt><dd>$6,000</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="saqqara-band" aria-label="Datos principales">
+    <div class="container">
+      <div class="saqqara-stat-row">
+        {propertyStats.map((item) => (
+          <div class="saqqara-stat">
+            <strong>{item.value}</strong>
+            <span>{item.label}</span>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="saqqara-section saqqara-section--split" id="departamento">
+    <div class="container saqqara-split">
+      <div>
+        <p class="saqqara-kicker">El departamento</p>
+        <h2>Compacto, nuevo y con lo que realmente importa resuelto.</h2>
+      </div>
+      <div class="saqqara-copy">
+        <p>
+          La propiedad se entrega equipada con cocina, climas, canceles, bodega
+          y dos cajones de estacionamiento. Su distribucion de una recamara
+          permite una operacion eficiente para vivirlo, rentarlo o conservarlo
+          como activo patrimonial en San Pedro.
+        </p>
+        <ul class="saqqara-checks">
+          {quickFacts.map((fact) => <li>{fact}</li>)}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="saqqara-gallery-section" aria-label="Galeria del departamento">
+    <div class="container">
+      <div class="saqqara-gallery">
+        {apartmentGallery.map((item) => (
+          <figure>
+            <img src={item.src} alt={item.alt} width="1400" height="1050" loading="lazy" />
+            <figcaption>{item.label}</figcaption>
+          </figure>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="saqqara-section saqqara-investment" id="inversion">
+    <div class="container saqqara-investment__grid">
+      <div>
+        <p class="saqqara-kicker">Lectura de oportunidad</p>
+        <h2>Un precio de entrada poco comun para Saqqara.</h2>
+      </div>
+      <div class="saqqara-investment__panel">
+        <p>
+          La renta estimada para este perfil de departamento se ubica entre
+          $70,000 y $75,000 mensuales, sujeta a condiciones de mercado,
+          equipamiento final y perfil del arrendatario.
+        </p>
+        <p>
+          Como referencia comercial, el ultimo departamento vendido de este tipo
+          se reporta alrededor de $15 MDP. La comparacion sugiere un margen de
+          valor atractivo, siempre sujeto a validacion documental y condiciones
+          de cierre.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="saqqara-section" id="amenidades">
+    <div class="container">
+      <div class="saqqara-section-heading">
+        <p class="saqqara-kicker">Amenidades de Torre Saqqara</p>
+        <h2>Mas que un departamento: una infraestructura residencial completa.</h2>
+        <p>
+          Saqqara integra espacios sociales, wellness, trabajo y entretenimiento
+          que elevan el dia a dia y sostienen la demanda de renta en la zona.
+        </p>
+      </div>
+
+      <div class="saqqara-amenity-grid">
+        {amenityGallery.map((item) => (
+          <figure>
+            <img src={item.src} alt={item.alt} width="1400" height="900" loading="lazy" />
+            <figcaption>{item.title}</figcaption>
+          </figure>
+        ))}
+      </div>
+
+      <ul class="saqqara-amenity-list">
+        {amenities.map((item) => <li>{item}</li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="saqqara-section saqqara-location" id="ubicacion">
+    <div class="container saqqara-location__grid">
+      <div>
+        <p class="saqqara-kicker">Ubicacion</p>
+        <h2>Av. José Vasconcelos 153, Jardines del Campestre.</h2>
+        <p>
+          Una direccion consolidada en San Pedro Garza García, cerca del Club
+          Campestre, servicios de Valle y conexiones rapidas hacia los
+          principales corredores de la zona.
+        </p>
+        <a
+          class="saqqara-link"
+          href="https://www.google.com/maps/search/?api=1&query=Av.%20Jose%20Vasconcelos%20153%2C%20Jardines%20de%20Campestre%2C%20San%20Pedro%20Garza%20Garcia%2C%20Nuevo%20Leon"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Abrir ubicación en Google Maps
+        </a>
+      </div>
+      <img
+        src="/images/saqqara/building-street.webp"
+        alt="Fachada de Torre Saqqara vista desde nivel de calle"
+        width="1400"
+        height="1867"
+        loading="lazy"
+      />
+    </div>
+  </section>
+
+  <section class="saqqara-video" aria-label="Tour en video">
+    <div class="container">
+      <div class="saqqara-video__frame">
+        <video controls playsinline preload="metadata" poster="/images/saqqara/living-view.webp">
+          <source src="/images/saqqara/tour.mp4" type="video/mp4" />
+        </video>
+        <div>
+          <p class="saqqara-kicker">Tour disponible</p>
+          <h2>Recorre el departamento antes de agendar.</h2>
+          <p>
+            El video ayuda a validar distribucion, entrada de luz, acabados y
+            proporcion real de los espacios antes de coordinar una visita.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="saqqara-contact" id="contacto">
+    <div class="container saqqara-contact__grid">
+      <div>
+        <p class="saqqara-kicker">Contacto directo</p>
+        <h2>Agenda una llamada o solicita la ficha completa.</h2>
+        <p>
+          Deja tus datos y se abrirá WhatsApp con un mensaje listo para Smart
+          Spaces. Tambien puedes escribir directo al número de contacto.
+        </p>
+        <div class="saqqara-contact__direct">
+          <span>WhatsApp</span>
+          <a href={whatsappLeadUrl}>+52 55 1680 1341</a>
+        </div>
+      </div>
+
+      <form class="saqqara-form" id="lead-form">
+        <label>
+          Nombre
+          <input name="name" type="text" autocomplete="name" required />
+        </label>
+        <label>
+          Teléfono
+          <input name="phone" type="tel" autocomplete="tel" required />
+        </label>
+        <label>
+          Email
+          <input name="email" type="email" autocomplete="email" />
+        </label>
+        <label>
+          Interés principal
+          <select name="interest">
+            <option>Quiero agendar visita</option>
+            <option>Quiero ficha y documentos</option>
+            <option>Quiero analizarlo como inversión</option>
+            <option>Quiero hacer una oferta</option>
+          </select>
+        </label>
+        <label class="saqqara-form__wide">
+          Mensaje
+          <textarea name="message" rows="4">Me interesa el departamento EB-TX1002 en Saqqara Torre 2.</textarea>
+        </label>
+        <button class="saqqara-button saqqara-button--primary saqqara-form__wide" type="submit">
+          Enviar por WhatsApp
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <a class="saqqara-floating" href={whatsappLeadUrl} aria-label="Contactar por WhatsApp">
+    WhatsApp
+  </a>
 </Base>
+
+<script is:inline define:vars={{ whatsappNumber }}>
+  function initLeadForm() {
+    const form = document.getElementById("lead-form");
+    if (!form) return;
+
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const data = new FormData(form);
+      const message = [
+        "Hola, quiero informacion del departamento EB-TX1002 en Saqqara Torre 2.",
+        `Nombre: ${data.get("name") || ""}`,
+        `Telefono: ${data.get("phone") || ""}`,
+        `Email: ${data.get("email") || ""}`,
+        `Interes: ${data.get("interest") || ""}`,
+        `Mensaje: ${data.get("message") || ""}`,
+      ].join("\n");
+
+      window.open(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`, "_blank", "noopener");
+    });
+  }
+
+  document.addEventListener("astro:page-load", initLeadForm);
+</script>
+
+<style>
+  :global(body) {
+    background:
+      radial-gradient(circle at 15% 0%, rgba(201, 166, 107, 0.16), transparent 30rem),
+      linear-gradient(180deg, #11130f 0%, #171915 42%, #f1eee7 42%, #f1eee7 100%);
+  }
+
+  :global(html),
+  :global(body) {
+    overflow-x: hidden;
+  }
+
+  .saqqara-hero {
+    min-height: 92vh;
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+  }
+
+  .saqqara-hero__image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    z-index: -3;
+  }
+
+  .saqqara-hero__shade {
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(90deg, rgba(12, 14, 11, 0.92) 0%, rgba(12, 14, 11, 0.78) 42%, rgba(12, 14, 11, 0.22) 100%),
+      linear-gradient(0deg, rgba(12, 14, 11, 0.8) 0%, transparent 46%);
+    z-index: -2;
+  }
+
+  .saqqara-hero__content {
+    min-height: 92vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding-top: clamp(7rem, 14vh, 11rem);
+    padding-bottom: clamp(2.5rem, 7vh, 6rem);
+  }
+
+  .saqqara-eyebrow,
+  .saqqara-kicker {
+    color: #d2b579;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+
+  .saqqara-hero__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(19rem, 25rem);
+    gap: clamp(2rem, 6vw, 6rem);
+    align-items: end;
+    margin-top: clamp(1.5rem, 5vh, 4rem);
+  }
+
+  .saqqara-hero__copy {
+    max-width: 52rem;
+  }
+
+  .saqqara-hero h1,
+  .saqqara-section h2,
+  .saqqara-video h2,
+  .saqqara-contact h2 {
+    letter-spacing: 0;
+    text-wrap: balance;
+  }
+
+  .saqqara-hero h1 {
+    color: #fbf7ef;
+    font-size: clamp(3rem, 8vw, 7.4rem);
+    line-height: 0.93;
+    font-weight: 600;
+    margin: 0.6rem 0 1.4rem;
+    max-width: 12ch;
+  }
+
+  .saqqara-lead {
+    color: rgba(251, 247, 239, 0.82);
+    font-size: clamp(1.05rem, 1.6vw, 1.25rem);
+    line-height: 1.65;
+    max-width: 45rem;
+  }
+
+  .saqqara-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.85rem;
+    margin-top: 2rem;
+  }
+
+  .saqqara-button {
+    min-height: 3rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    padding: 0.9rem 1.3rem;
+    font-weight: 700;
+    transition: transform 180ms ease, background 180ms ease, border-color 180ms ease;
+  }
+
+  .saqqara-button:hover {
+    transform: translateY(-1px);
+  }
+
+  .saqqara-button:focus-visible,
+  .saqqara-link:focus-visible,
+  .saqqara-floating:focus-visible {
+    outline: 3px solid rgba(210, 181, 121, 0.8);
+    outline-offset: 4px;
+  }
+
+  .saqqara-button--primary {
+    background: #d2b579;
+    color: #151711;
+    border: 1px solid #d2b579;
+  }
+
+  .saqqara-button--ghost {
+    color: #fbf7ef;
+    border: 1px solid rgba(251, 247, 239, 0.42);
+    background: rgba(251, 247, 239, 0.08);
+  }
+
+  .saqqara-hero__card {
+    background: rgba(20, 22, 17, 0.84);
+    border: 1px solid rgba(251, 247, 239, 0.18);
+    padding: 0.75rem;
+    border-radius: 1.25rem;
+    box-shadow: 0 2rem 5rem rgba(0, 0, 0, 0.28);
+  }
+
+  .saqqara-hero__card img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 0.8rem;
+  }
+
+  .saqqara-price {
+    display: grid;
+    gap: 0.2rem;
+    padding: 1.1rem 0.3rem 0.9rem;
+  }
+
+  .saqqara-price span,
+  .saqqara-mini-specs dt {
+    color: rgba(251, 247, 239, 0.62);
+    font-size: 0.82rem;
+  }
+
+  .saqqara-price strong {
+    color: #fbf7ef;
+    font-size: clamp(1.35rem, 3vw, 1.85rem);
+  }
+
+  .saqqara-mini-specs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.6rem;
+  }
+
+  .saqqara-mini-specs div {
+    border-top: 1px solid rgba(251, 247, 239, 0.14);
+    padding: 0.8rem 0.3rem 0.25rem;
+  }
+
+  .saqqara-mini-specs dd {
+    color: #fbf7ef;
+    margin: 0.15rem 0 0;
+    font-weight: 700;
+  }
+
+  .saqqara-band {
+    background: #151711;
+    border-top: 1px solid rgba(251, 247, 239, 0.12);
+    border-bottom: 1px solid rgba(251, 247, 239, 0.12);
+  }
+
+  .saqqara-stat-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .saqqara-stat {
+    padding: clamp(1rem, 3vw, 2rem);
+    border-left: 1px solid rgba(251, 247, 239, 0.12);
+  }
+
+  .saqqara-stat:last-child {
+    border-right: 1px solid rgba(251, 247, 239, 0.12);
+  }
+
+  .saqqara-stat strong {
+    display: block;
+    color: #fbf7ef;
+    font-size: clamp(1.2rem, 3vw, 2.4rem);
+    line-height: 1;
+  }
+
+  .saqqara-stat span {
+    color: rgba(251, 247, 239, 0.62);
+    display: block;
+    margin-top: 0.55rem;
+  }
+
+  .saqqara-section,
+  .saqqara-gallery-section,
+  .saqqara-video,
+  .saqqara-contact {
+    color: #1f211b;
+    background: #f1eee7;
+    padding: clamp(4.5rem, 9vw, 8rem) 0;
+  }
+
+  .saqqara-section--split {
+    padding-bottom: clamp(2.5rem, 5vw, 4rem);
+  }
+
+  .saqqara-split,
+  .saqqara-investment__grid,
+  .saqqara-location__grid,
+  .saqqara-contact__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: clamp(2rem, 6vw, 6rem);
+    align-items: start;
+  }
+
+  .saqqara-section h2,
+  .saqqara-video h2,
+  .saqqara-contact h2 {
+    color: #1f211b;
+    font-size: clamp(2.25rem, 5.2vw, 4.8rem);
+    line-height: 0.98;
+    font-weight: 600;
+    margin: 0.6rem 0 0;
+  }
+
+  .saqqara-copy p,
+  .saqqara-section-heading p,
+  .saqqara-investment__panel p,
+  .saqqara-location p,
+  .saqqara-video p,
+  .saqqara-contact p {
+    color: rgba(31, 33, 27, 0.72);
+    font-size: 1.05rem;
+    line-height: 1.8;
+  }
+
+  .saqqara-checks {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.8rem;
+    margin-top: 1.5rem;
+  }
+
+  .saqqara-checks li,
+  .saqqara-amenity-list li {
+    border: 1px solid rgba(31, 33, 27, 0.14);
+    border-radius: 999px;
+    padding: 0.72rem 1rem;
+    color: #25271f;
+    background: rgba(255, 252, 245, 0.45);
+  }
+
+  .saqqara-gallery {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 1rem;
+  }
+
+  .saqqara-gallery figure,
+  .saqqara-amenity-grid figure {
+    margin: 0;
+    position: relative;
+    overflow: hidden;
+    border-radius: 1.1rem;
+    background: #d9d3c7;
+  }
+
+  .saqqara-gallery figure:first-child {
+    grid-row: span 2;
+  }
+
+  .saqqara-gallery img,
+  .saqqara-amenity-grid img,
+  .saqqara-location img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .saqqara-gallery figure:first-child img {
+    min-height: 42rem;
+  }
+
+  .saqqara-gallery figure:not(:first-child) img {
+    min-height: 20.5rem;
+  }
+
+  .saqqara-gallery figcaption,
+  .saqqara-amenity-grid figcaption {
+    position: absolute;
+    left: 1rem;
+    bottom: 1rem;
+    color: #fbf7ef;
+    background: rgba(17, 19, 15, 0.72);
+    border: 1px solid rgba(251, 247, 239, 0.16);
+    border-radius: 999px;
+    padding: 0.45rem 0.75rem;
+    font-size: 0.86rem;
+    font-weight: 700;
+  }
+
+  .saqqara-investment {
+    background: #151711;
+    color: #fbf7ef;
+  }
+
+  .saqqara-investment h2,
+  .saqqara-investment .saqqara-kicker {
+    color: #fbf7ef;
+  }
+
+  .saqqara-investment__panel {
+    border: 1px solid rgba(251, 247, 239, 0.14);
+    border-radius: 1.25rem;
+    padding: clamp(1.5rem, 4vw, 2.5rem);
+    background: rgba(251, 247, 239, 0.05);
+  }
+
+  .saqqara-investment__panel p {
+    color: rgba(251, 247, 239, 0.76);
+  }
+
+  .saqqara-section-heading {
+    max-width: 55rem;
+    margin-bottom: 2rem;
+  }
+
+  .saqqara-amenity-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .saqqara-amenity-grid figure {
+    aspect-ratio: 4 / 5;
+  }
+
+  .saqqara-amenity-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.7rem;
+    margin-top: 1.6rem;
+  }
+
+  .saqqara-location {
+    padding-top: 0;
+  }
+
+  .saqqara-location__grid {
+    align-items: center;
+  }
+
+  .saqqara-location img {
+    border-radius: 1.25rem;
+    max-height: 46rem;
+  }
+
+  .saqqara-link {
+    display: inline-flex;
+    margin-top: 1.2rem;
+    color: #665026;
+    font-weight: 800;
+    text-decoration: underline;
+    text-underline-offset: 0.35rem;
+  }
+
+  .saqqara-video {
+    background: #ddd8cd;
+  }
+
+  .saqqara-video__frame {
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(18rem, 0.6fr);
+    gap: clamp(1.5rem, 4vw, 3rem);
+    align-items: center;
+  }
+
+  .saqqara-video video {
+    width: 100%;
+    border-radius: 1.25rem;
+    background: #11130f;
+    display: block;
+  }
+
+  .saqqara-contact {
+    background: #11130f;
+    color: #fbf7ef;
+  }
+
+  .saqqara-contact h2 {
+    color: #fbf7ef;
+  }
+
+  .saqqara-contact p {
+    color: rgba(251, 247, 239, 0.72);
+  }
+
+  .saqqara-contact__direct {
+    display: grid;
+    gap: 0.2rem;
+    margin-top: 2rem;
+  }
+
+  .saqqara-contact__direct span {
+    color: rgba(251, 247, 239, 0.58);
+  }
+
+  .saqqara-contact__direct a {
+    color: #d2b579;
+    font-size: 1.6rem;
+    font-weight: 800;
+  }
+
+  .saqqara-form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    background: rgba(251, 247, 239, 0.06);
+    border: 1px solid rgba(251, 247, 239, 0.14);
+    border-radius: 1.25rem;
+    padding: clamp(1rem, 4vw, 2rem);
+  }
+
+  .saqqara-form label {
+    display: grid;
+    gap: 0.45rem;
+    color: rgba(251, 247, 239, 0.74);
+    font-weight: 700;
+  }
+
+  .saqqara-form input,
+  .saqqara-form select,
+  .saqqara-form textarea {
+    width: 100%;
+    border: 1px solid rgba(251, 247, 239, 0.18);
+    border-radius: 0.85rem;
+    background: rgba(251, 247, 239, 0.08);
+    color: #fbf7ef;
+    padding: 0.85rem 1rem;
+  }
+
+  .saqqara-form select option {
+    color: #1f211b;
+  }
+
+  .saqqara-form textarea {
+    resize: vertical;
+  }
+
+  .saqqara-form__wide {
+    grid-column: 1 / -1;
+  }
+
+  .saqqara-floating {
+    position: fixed;
+    right: 1rem;
+    bottom: 1rem;
+    z-index: 40;
+    background: #1f7a48;
+    color: #fbf7ef;
+    border: 1px solid rgba(251, 247, 239, 0.22);
+    border-radius: 999px;
+    padding: 0.85rem 1rem;
+    font-weight: 800;
+    box-shadow: 0 1rem 2.4rem rgba(0, 0, 0, 0.25);
+  }
+
+  @media (max-width: 1024px) {
+    .saqqara-hero__grid,
+    .saqqara-split,
+    .saqqara-investment__grid,
+    .saqqara-location__grid,
+    .saqqara-contact__grid,
+    .saqqara-video__frame {
+      grid-template-columns: 1fr;
+    }
+
+    .saqqara-hero h1 {
+      max-width: 11ch;
+    }
+
+    .saqqara-hero__card {
+      max-width: 30rem;
+    }
+
+    .saqqara-amenity-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 720px) {
+    .saqqara-hero {
+      min-height: auto;
+    }
+
+    .saqqara-hero__content {
+      min-height: auto;
+      padding-top: 8rem;
+    }
+
+    .saqqara-stat-row,
+    .saqqara-checks,
+    .saqqara-gallery,
+    .saqqara-amenity-grid,
+    .saqqara-form {
+      grid-template-columns: 1fr;
+    }
+
+    .saqqara-stat,
+    .saqqara-stat:last-child {
+      border-right: 0;
+      border-left: 0;
+      border-top: 1px solid rgba(251, 247, 239, 0.12);
+    }
+
+    .saqqara-gallery figure:first-child {
+      grid-row: auto;
+    }
+
+    .saqqara-gallery figure:first-child img,
+    .saqqara-gallery figure:not(:first-child) img {
+      min-height: 18rem;
+    }
+
+    .saqqara-actions {
+      flex-direction: column;
+    }
+
+    .saqqara-button {
+      width: 100%;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .saqqara-button,
+    .saqqara-floating {
+      transition: none;
+    }
+  }
+</style>

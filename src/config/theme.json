@@ -2,27 +2,27 @@
   "colors": {
     "default": {
       "theme_color": {
-        "primary": "#8F2FFE",
-        "secondary": "#DF53FE",
-        "primary-dark": "#1A131F",
-        "body": "#0E0912",
-        "border": "#FFFFFF",
-        "light": "#fff",
-        "gray": "#B9B7BA",
-        "dark": "#121212",
-        "dark_gray": "#292929",
-        "card": "#151019"
+        "primary": "#C9A66B",
+        "secondary": "#7A8D7A",
+        "primary-dark": "#1F211B",
+        "body": "#11130F",
+        "border": "#F4EFE6",
+        "light": "#FBF7EF",
+        "gray": "#B8B1A4",
+        "dark": "#151711",
+        "dark_gray": "#2E3028",
+        "card": "#1A1C17"
       },
       "text_color": {
-        "text": "#ffffff",
-        "text_dark": "#040404",
-        "text_light": "#f7f7f7"
+        "text": "#FBF7EF",
+        "text_dark": "#1F211B",
+        "text_light": "#F4EFE6"
       }
     }
   },
   "fonts": {
     "font_family": {
-      "primary": "Inter:wght@300;400;500;600",
+      "primary": "system-ui",
       "primary_type": "sans-serif"
     },
     "font_size": { "base": "16", "scale": "1.2" }

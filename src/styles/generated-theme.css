@@ -6,22 +6,22 @@
 
 @theme {
   /* === Colors === */
-  --color-primary: #8F2FFE;
-  --color-secondary: #DF53FE;
-  --color-primary-dark: #1A131F;
-  --color-body: #0E0912;
-  --color-border: #FFFFFF;
-  --color-light: #fff;
-  --color-gray: #B9B7BA;
-  --color-dark: #121212;
-  --color-dark-gray: #292929;
-  --color-card: #151019;
-  --color-text: #ffffff;
-  --color-text-dark: #040404;
-  --color-text-light: #f7f7f7;
+  --color-primary: #C9A66B;
+  --color-secondary: #7A8D7A;
+  --color-primary-dark: #1F211B;
+  --color-body: #11130F;
+  --color-border: #F4EFE6;
+  --color-light: #FBF7EF;
+  --color-gray: #B8B1A4;
+  --color-dark: #151711;
+  --color-dark-gray: #2E3028;
+  --color-card: #1A1C17;
+  --color-text: #FBF7EF;
+  --color-text-dark: #1F211B;
+  --color-text-light: #F4EFE6;
 
   /* === Font Families === */
-  --font-primary: Inter, sans-serif;
+  --font-primary: system-ui, sans-serif;
 
   /* === Font Sizes === */
   --text-base: 16px;
